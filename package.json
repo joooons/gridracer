@@ -1,0 +1,14 @@
+{
+  "name": "gridracer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GRIDRACER - graph-paper racing game, served from a Cloudflare Worker with live rooms for online play",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test:local": "node test/local-server.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "type": "module"
+}
